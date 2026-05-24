@@ -4,6 +4,4 @@ __pycache__/
 venv/
 .env
 .DS_Store
-models/*.pkl
-models/metrics.json
 .ipynb_checkpoints/
